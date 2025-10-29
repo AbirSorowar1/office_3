@@ -1,0 +1,736 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>BrandName – High Quality Courses</title>
+
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- Font Awesome -->
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" rel="stylesheet" />
+    <!-- Poppins Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet" />
+
+    <style>
+        .font-poppins {
+            font-family: 'Poppins', sans-serif;
+        }
+    </style>
+</head>
+
+<body class="bg-white text-gray-800 font-poppins">
+
+    <!-- MAIN PAGE CONTAINER -->
+    <div class="relative w-[1440px] h-[1102px] mx-auto overflow-hidden">
+
+        <!-- HERO IMAGE (DARKER + BLUR) -->
+        <img src="firstphoto.jpg" alt="Hero"
+            class="absolute top-0 left-0 w-[1440px] h-[897px] object-cover brightness-[0.55]" />
+
+        <!-- NAVIGATION BAR (Fixed, Same Line) -->
+        <nav class="top-0 left-[59px] w-[1322px] h-[91px] flex items-center z-50 text-white">
+
+            <!-- BrandName (left: 400px) -->
+            <div class="absolute left-[141px] w-[187px] h-[58px] text-[26px] font-bold flex items-center">
+                BrandName
+            </div>
+
+            <!-- Nav Links (left: 600px, gap:21px) -->
+            <div class="absolute left-[364px] w-[275px] h-[24px] flex gap-[21px] text-lg items-center">
+                <a href="#" class="hover:text-[#FF6551] transition-colors duration-300">Home</a>
+                <a href="#" class="hover:text-[#FF6551] transition-colors duration-300">Product</a>
+                <a href="#" class="hover:text-[#FF6551] transition-colors duration-300">Pricing</a>
+                <a href="#" class="hover:text-[#FF6551] transition-colors duration-300">Contact</a>
+            </div>
+
+            <!-- Login + Join Us (left: 1000px, gap:45px) -->
+            <div class="absolute left-[850px] w-[300px] h-[52px] flex gap-[10px] items-center">
+                <button
+                    class="w-[118px] h-[52px] bg-transparent text-white rounded-lg text-base hover:bg-white hover:text-[#FF6551] transition-all duration-300">
+                    Login
+                </button>
+                <button
+                    class="w-[137px] h-[52px] bg-[#FF6551] text-white font-bold rounded-lg text-base flex items-center justify-center hover:bg-red-800 transition-colors duration-300">
+                    JOIN US →
+                </button>
+            </div>
+        </nav>
+
+        <!-- HERO TEXT BOX (Centered) -->
+        <div
+            class="absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2 w-[701px] h-[466px] flex flex-col items-center justify-center text-center text-white z-10 px-4">
+            <h5 class="text-[#FFC652]">Join Us</h5>
+            <h1 class="text-[60px] font-bold leading-tight">
+                High Quality<br>Courses
+            </h1>
+            <p class="mt-4 text-xl">
+                Our goal is to make online education work for everyone
+            </p>
+            <button
+                class="mt-5 w-[137px] h-[52px] bg-[#FF6551] text-white font-bold rounded-lg text-lg hover:bg-red-800 transition-colors duration-300">
+                JOIN US
+            </button>
+        </div>
+
+        <!-- CARDS SECTION -->
+        <div
+            class="absolute top-[802px] left-1/2 transform -translate-x-1/2 w-[1046px] h-[300px] flex justify-center gap-[30px] z-20 -mt-10">
+
+            <!-- Card 1 -->
+            <div
+                class="w-[328px] h-[300px] bg-white rounded-2xl shadow-md pt-5 px-10 pb-9 hover:-translate-y-2.5 hover:shadow-lg transition-all duration-300 relative">
+                <div
+                    class="absolute top-2 left-4 w-14 h-12 bg-[#B6D7FF] text-red-600 rounded-xl flex items-center justify-center text-2xl shadow-sm">
+                    <i class="fas fa-chalkboard"></i>
+                </div>
+                <div class="pt-[70px] pl-5 text-left">
+                    <h2 class="text-2xl font-semibold text-black mt-2.5">Lifetime Access</h2>
+                    <div class="w-[50px] border-[2px] border-[#E74040]"></div>
+                    <p class="text-[15px] text-gray-600 mt-2.5 leading-relaxed">
+                        The gradual accumulation of information about atomic and small-scale behaviour ...
+                    </p>
+                </div>
+            </div>
+
+            <!-- Card 2 -->
+            <div
+                class="w-[328px] h-[300px] bg-white rounded-2xl shadow-md pt-5 px-10 pb-9 hover:-translate-y-2.5 hover:shadow-lg transition-all duration-300 relative">
+                <div
+                    class="absolute top-2 left-4 w-14 h-12 bg-[#B6D7FF] text-red-600 rounded-xl flex items-center justify-center text-2xl shadow-sm">
+                    <i class="fas fa-briefcase"></i>
+                </div>
+                <div class="pt-[70px] pl-5 text-left">
+                    <h2 class="text-2xl font-semibold text-black mt-2.5">Training Courses</h2>
+                    <div class="w-[50px] border-[2px] border-[#E74040]"></div>
+                    <p class="text-[15px] text-gray-600 mt-2.5 leading-relaxed">
+                        The gradual accumulation of information about atomic and small-scale behaviour ...
+                    </p>
+                </div>
+            </div>
+
+            <!-- Card 3 -->
+            <div
+                class="w-[328px] h-[300px] bg-[#FF6551] rounded-2xl shadow-md pt-5 px-10 pb-9 hover:-translate-y-2.5 hover:shadow-lg transition-all duration-300 relative text-white">
+                <div
+                    class="absolute top-2 left-4 w-14 h-12 bg-[#B6D7FF] text-red-600 rounded-xl flex items-center justify-center text-2xl shadow-sm">
+                    <i class="fas fa-book"></i>
+                </div>
+                <div class="pt-[70px] pl-5 text-left">
+                    <h2 class="text-2xl font-semibold mt-2.5">Expert Instruction</h2>
+                    <div class="w-[50px] border-[2px] border-[#ffffff]"></div>
+                    <p class="text-[15px] mt-2.5 leading-relaxed">
+                        The gradual accumulation of information about atomic and small-scale behaviour ...
+                    </p>
+                </div>
+            </div>
+
+        </div>
+    </div>
+    <!-- Second Page Section -->
+    <section
+        class="flex flex-col md:flex-row items-center justify-center px-4 sm:px-24 py-40 bg-white gap-[150px] w-[1050px] h-[783px] mx-auto">
+        <!-- Right Side (Images) -->
+        <div class="flex-1 h-full flex flex-col justify-center relative w-[544px] h-[463px]">
+            <!-- Ellipse background -->
+            <div
+                class="absolute w-60 h-60 bg-gradient-radial from-[rgba(21,12,70,0.4)] to-transparent rounded-full top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 z-0 filter blur-md">
+            </div>
+            <!-- Images -->
+            <img src="page 2 (2).png" alt="main" class="relative w-[376.94px] h-auto rounded-lg z-10">
+            <img src="page 2 (3).png" alt="main img er center right"
+                class="absolute w-[115px] h-auto rounded-lg top-1/2 right-[-80px] z-[1] hover:scale-105 transition-transform duration-300">
+            <img src="page 2 (1).png" alt="main image er center left"
+                class="absolute w-[139px] h-auto rounded-lg top-1/4 left-[-100px] z-[1] hover:scale-105 transition-transform duration-300">
+            <img src="page 2 (4).png" alt="main image er bottom left"
+                class="absolute w-[90px] h-auto rounded-lg bottom-[50px] left-[-80px] z-[1] hover:scale-105 transition-transform duration-300">
+        </div>
+        <!-- Left Side (Text) -->
+        <div class="flex-1 h-full flex flex-col justify-center w-[381px] h-[246px] mt-[30px] gap-[35px] ">
+            <div class="w-[94px] border-[7px] border-[#E74040]"></div>
+            <h1 class="text-4xl font-bold">Watch Our Course</h1>
+            <p class="text-lg text-gray-600 leading-loose">Problem trying to resolve the conflict between the two major
+                realms of classical physics:</p>
+            <p class="text-lg text-gray-600 leading-loose">Newtonian mechanics</p>
+            <p class="text-lg text-gray-600 leading-loose"></p>
+            <h3 class="font-bold text-[#FF6551] cursor-pointer hover:text-red-800 transition-colors duration-300">Learn
+                More &gt;</h3>
+        </div>
+    </section>
+    <!-- ====== Third Page Section ====== -->
+    <section
+        class="flex flex-col md:flex-row items-start justify-start px-[120px] py-[80px] bg-white gap-[30px] w-[1440px] h-[676px] mx-auto relative">
+
+        <!-- Left Side (Text Section) -->
+        <div class="flex-1 flex flex-col justify-start items-start w-[507px] h-[246px] gap-[35px] mt-[64px]">
+            <div class="w-[94px] border-[7px] border-[#E74040]"></div>
+            <h1 class="text-4xl font-bold">Every Client Matters</h1>
+            <p class="text-lg text-gray-600 leading-loose">Problems trying to resolve the conflict between the two major
+                realms of Classical physics: Newtonian mechanics</p>
+            <p class="text-lg text-gray-600 leading-loose">Newtonian mechanics</p>
+            <h3 class="font-bold text-[#FF6551] cursor-pointer hover:text-red-800 transition-colors duration-300">
+                Learn More &gt;
+            </h3>
+        </div>
+
+        <!-- Right Side (Image Section) -->
+        <div class="flex-1 flex flex-col justify-center relative w-[513px] h-[363px]">
+            <div class="relative inline-block">
+                <img src="3rd_page.jpg" alt="main"
+                    class="w-[513px] h-[363px] rounded-lg hover:scale-105 transition-transform duration-300">
+                <i
+                    class="fas fa-play-circle absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 
+                text-5xl text-[#FF6551] bg-white rounded-full hover:text-red-800 hover:scale-110 transition-all duration-300 z-10"></i>
+            </div>
+        </div>
+
+    </section>
+
+    <!-- Fourth Page Section -->
+    <section
+        class="flex flex-col items-center justify-start py-[80px] px-4 sm:px-24 bg-white gap-[80px] w-[1440px] mx-auto relative">
+
+        <!-- Text Section -->
+        <div class="flex flex-col justify-center w-[1044px] h-[134px] gap-[10px] self-start">
+            <h4 class="font-bold mb-2 text-red-600 text-base">Courses</h4>
+            <h1 class="font-bold mb-2 text-black text-4xl whitespace-nowrap">Get Quality Education</h1>
+            <p class="text-lg text-gray-600 leading-snug">Problems trying to resolve the conflict between</p>
+            <p class="text-lg text-gray-600 leading-snug">the two major realms of Classical physics: Newtonian mechanics
+            </p>
+        </div>
+
+        <!-- Image Cards Section -->
+        <div class="flex justify-between items-start gap-[30px] w-[1080px] mx-auto">
+
+            <!-- Card 1 -->
+            <div class="relative flex flex-col w-[240px] h-[602px]">
+                <div class="relative">
+                    <img src="4th_page (3).jpg" alt="1"
+                        class="w-[240px] h-[300px] rounded-lg object-cover hover:scale-105 transition-transform duration-300">
+                    <div
+                        class="absolute top-2.5 left-2.5 bg-red-600 text-white px-2.5 py-1 rounded text-xs font-semibold uppercase">
+                        Sale</div>
+                    <div class="absolute bottom-2.5 left-1/2 -translate-x-1/2 flex gap-2.5">
+                        <span
+                            class="bg-white border border-black rounded-full w-[30px] h-[30px] flex items-center justify-center shadow-sm text-base">❤️</span>
+                        <span
+                            class="bg-white border border-black rounded-full w-[30px] h-[30px] flex items-center justify-center shadow-sm">
+                            <i class="fa-solid fa-bag-shopping text-black text-base"></i>
+                        </span>
+                        <span
+                            class="bg-white border border-black rounded-full w-[30px] h-[30px] flex items-center justify-center shadow-sm">
+                            <i class="fa-solid fa-eye text-black text-base"></i>
+                        </span>
+                    </div>
+                </div>
+
+                <div
+                    class="bg-white rounded-lg pt-[25px] pr-[25px] pb-[35px] pl-[25px] mt-2.5 text-left flex-grow w-[232px] h-[302px] gap-[10px] flex flex-col">
+                    <div class="flex items-center justify-between gap-2.5 text-sm font-semibold mb-2.5">
+                        <span class="text-xs font-semibold whitespace-nowrap text-[#FF6551]">Books Library</span>
+                        <div class="flex items-center gap-1 bg-gray-200 rounded-full px-2.5 py-1 text-xs font-semibold">
+                            <span class="text-yellow-500">★</span> 4.9
+                        </div>
+                    </div>
+                    <h5 class="text-lg font-bold mb-2.5 whitespace-nowrap">Our Expert Teachers</h5>
+                    <p class="text-sm text-gray-600 mb-2.5 leading-snug">We focus on ergonomics and meeting you...</p>
+                    <p class="text-sm text-gray-600 mb-2.5">15 Sales</p>
+                    <p class="mb-2.5"><span class="text-gray-400 line-through mr-2.5">$16.48</span><span
+                            class="text-blue-500 inline-block">$6.48</span></p>
+                    <a href="#"
+                        class="inline-flex items-center justify-center bg-white border border-[#FF6551] text-[#FF6551]  px-[20px] py-[10px] rounded-[37px] text-sm font-semibold hover:bg-red-600 hover:text-white transition-colors duration-300 w-[141px] h-[44px]">
+                        Learn More &gt;</a>
+                </div>
+            </div>
+
+            <!-- Card 2 -->
+            <div class="relative flex flex-col w-[240px] h-[602px]">
+                <div class="relative">
+                    <img src="4th_page (1).jpg" alt="2"
+                        class="w-[240px] h-[300px] rounded-lg object-cover hover:scale-105 transition-transform duration-300">
+                    <div
+                        class="absolute top-2.5 left-2.5 bg-red-600 text-white px-2.5 py-1 rounded text-xs font-semibold uppercase">
+                        Sale</div>
+                    <div class="absolute bottom-2.5 left-1/2 -translate-x-1/2 flex gap-2.5">
+                        <span
+                            class="bg-white border border-black rounded-full w-[30px] h-[30px] flex items-center justify-center shadow-sm text-base">❤️</span>
+                        <span
+                            class="bg-white border border-black rounded-full w-[30px] h-[30px] flex items-center justify-center shadow-sm">
+                            <i class="fa-solid fa-bag-shopping text-black text-base"></i>
+                        </span>
+                        <span
+                            class="bg-white border border-black rounded-full w-[30px] h-[30px] flex items-center justify-center shadow-sm">
+                            <i class="fa-solid fa-eye text-black text-base"></i>
+                        </span>
+                    </div>
+                </div>
+
+                <div
+                    class="bg-white rounded-lg pt-[25px] pr-[25px] pb-[35px] pl-[25px] mt-2.5 text-left flex-grow w-[232px] h-[302px] gap-[10px] flex flex-col">
+                    <div class="flex items-center justify-between gap-2.5 text-sm font-semibold mb-2.5">
+                        <span class="text-xs text-[#FF6551] font-semibold whitespace-nowrap">training Courses</span>
+                        <div class="flex items-center gap-1 bg-gray-200 rounded-full px-2.5 py-1 text-xs font-semibold">
+                            <span class="text-yellow-500">★</span> 4.8
+                        </div>
+                    </div>
+                    <h5 class="text-lg font-bold mb-2.5 whitespace-nowrap">Watch our Courses</h5>
+                    <p class="text-sm text-gray-600 mb-2.5 leading-snug">We focus on ergonomics
+                        and meeting you....</p>
+                    <p class="text-sm text-gray-600 mb-2.5">25 Sales</p>
+                    <p class="mb-2.5"><span class="text-gray-400 line-through mr-2.5">$19.99</span><span
+                            class="text-blue-500 inline-block">$8.99</span></p>
+                    <a href="#"
+                        class="inline-flex items-center justify-center bg-white border border-[#FF6551] text-[#FF6551] px-[20px] py-[10px] rounded-[37px] text-sm font-semibold hover:bg-red-600 hover:text-white transition-colors duration-300 w-[141px] h-[44px]">
+                        Learn More &gt;</a>
+                </div>
+            </div>
+
+            <!-- Card 3 -->
+            <div class="relative flex flex-col w-[240px] h-[602px]">
+                <div class="relative">
+                    <img src="4th_page (2).jpg" alt="3"
+                        class="w-[240px] h-[300px] rounded-lg object-cover hover:scale-105 transition-transform duration-300">
+                    <div
+                        class="absolute top-2.5 left-2.5 bg-red-600 text-white px-2.5 py-1 rounded text-xs font-semibold uppercase">
+                        Sale</div>
+                    <div class="absolute bottom-2.5 left-1/2 -translate-x-1/2 flex gap-2.5">
+                        <span
+                            class="bg-white border border-black rounded-full w-[30px] h-[30px] flex items-center justify-center shadow-sm text-base">❤️</span>
+                        <span
+                            class="bg-white border border-black rounded-full w-[30px] h-[30px] flex items-center justify-center shadow-sm">
+                            <i class="fa-solid fa-bag-shopping text-black text-base"></i>
+                        </span>
+                        <span
+                            class="bg-white border border-black rounded-full w-[30px] h-[30px] flex items-center justify-center shadow-sm">
+                            <i class="fa-solid fa-eye text-black text-base"></i>
+                        </span>
+                    </div>
+                </div>
+
+                <div
+                    class="bg-white rounded-lg pt-[25px] pr-[25px] pb-[35px] pl-[25px] mt-2.5 text-left flex-grow w-[232px] h-[302px] gap-[10px] flex flex-col">
+                    <div class="flex items-center justify-between gap-2.5 text-sm font-semibold mb-2.5">
+                        <span class="text-xs text-[#FF6551] font-semibold whitespace-nowrap">Expert instruction</span>
+                        <div class="flex items-center gap-1 bg-gray-200 rounded-full px-2.5 py-1 text-xs font-semibold">
+                            <span class="text-yellow-500">★</span> 4.7
+                        </div>
+                    </div>
+                    <h5 class="text-lg font-bold mb-2.5 whitespace-nowrap">Watch our Courses</h5>
+                    <p class="text-sm text-gray-600 mb-2.5 leading-snug">Boost your career with recognized...</p>
+                    <p class="text-sm text-gray-600 mb-2.5">30 Sales</p>
+                    <p class="mb-2.5"><span class="text-gray-400 line-through mr-2.5">$24.99</span><span
+                            class="text-blue-500 inline-block">$9.99</span></p>
+                    <a href="#"
+                        class="inline-flex items-center justify-center bg-white border border-[#FF6551] text-[#FF6551] px-[20px] py-[10px] rounded-[37px] text-sm font-semibold hover:bg-red-600 hover:text-white transition-colors duration-300 w-[141px] h-[44px]">
+                        Learn More &gt;</a>
+                </div>
+            </div>
+
+            <!-- Card 4 -->
+            <div class="relative flex flex-col w-[240px] h-[602px]">
+                <div class="relative">
+                    <img src="4th_page (4).jpg" alt="4"
+                        class="w-[240px] h-[300px] rounded-lg object-cover hover:scale-105 transition-transform duration-300">
+                    <div
+                        class="absolute top-2.5 left-2.5 bg-red-600 text-white px-2.5 py-1 rounded text-xs font-semibold uppercase">
+                        Sale</div>
+                    <div class="absolute bottom-2.5 left-1/2 -translate-x-1/2 flex gap-2.5">
+                        <span
+                            class="bg-white border border-black rounded-full w-[30px] h-[30px] flex items-center justify-center shadow-sm text-base">❤️</span>
+                        <span
+                            class="bg-white border border-black rounded-full w-[30px] h-[30px] flex items-center justify-center shadow-sm">
+                            <i class="fa-solid fa-bag-shopping text-black text-base"></i>
+                        </span>
+                        <span
+                            class="bg-white border border-black rounded-full w-[30px] h-[30px] flex items-center justify-center shadow-sm">
+                            <i class="fa-solid fa-eye text-black text-base"></i>
+                        </span>
+                    </div>
+                </div>
+
+                <div
+                    class="bg-white rounded-lg pt-[25px] pr-[25px] pb-[35px] pl-[25px] mt-2.5 text-left flex-grow w-[232px] h-[302px] gap-[10px] flex flex-col">
+                    <div class="flex items-center justify-between gap-2.5 text-sm font-semibold mb-2.5">
+                        <span class="text-xs text-[#FF6551] font-semibold whitespace-nowrap">Training Courses</span>
+                        <div class="flex items-center gap-1 bg-gray-200 rounded-full px-2.5 py-1 text-xs font-semibold">
+                            <span class="text-yellow-500">★</span> 5.0
+                        </div>
+                    </div>
+                    <h5 class="text-lg font-bold mb-2.5 whitespace-nowrap">Get Quality Education</h5>
+                    <p class="text-sm text-gray-600 mb-2.5 leading-snug">We focus on ergonomics
+                        and meeting you....</p>
+                    <p class="text-sm text-gray-600 mb-2.5">40 Sales</p>
+                    <p class="mb-2.5"><span class="text-gray-400 line-through mr-2.5">$29.99</span><span
+                            class="text-blue-500 inline-block">$11.99</span></p>
+                    <a href="#"
+                        class="inline-flex items-center justify-center bg-white border  border-[#FF6551] text-[#FF6551] px-[20px] py-[10px] rounded-[37px] text-sm font-semibold hover:bg-red-600 hover:text-white transition-colors duration-300 w-[141px] h-[44px]">
+                        Learn More &gt;</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- ====== Fifth Page Section ====== -->
+    <section
+        class="flex flex-col items-start justify-start px-[120px] py-[80px] bg-[#1d3277] gap-[80px] w-[1440px] h-[1471px] mx-auto relative">
+
+        <!-- Text Section -->
+        <div class="flex flex-col justify-center w-[1044px] h-[134px] gap-[10px] text-left">
+            <h4 class="font-bold mb-2 text-[#FF6551] text-base">Practice Advice</h4>
+            <h1 class="font-bold mb-2 text-white text-4xl whitespace-nowrap">Most Popular Courses</h1>
+            <p class="text-lg text-white leading-snug">Problems trying to resolve the conflict between</p>
+            <p class="text-lg text-white leading-snug">the two major realms of Classical physics: Newtonian mechanics
+            </p>
+        </div>
+
+        <!-- Cards Container -->
+        <div class="flex justify-center items-start gap-[35px] w-full mt-[29px]">
+
+            <!-- ===== Card 1 ===== -->
+            <div
+                class="bg-white w-[323px] h-[888px] rounded-[20px] flex flex-col items-start text-left shadow-lg px-[40px] py-[50px] gap-[25px] relative">
+                <!-- Icon -->
+                <div class="bg-[#FF6551] p-[15px] rounded-full flex items-center justify-center">
+                    <i class="fa-solid fa-heart text-white text-[40px]"></i>
+                </div>
+
+                <h3 class="text-[24px] font-bold text-black">FREE</h3>
+                <h6 class="text-[18px] text-gray-600 font-medium">Organize across all apps by hand</h6>
+                <h2 class="text-[24px] font-bold text-[#FF6551]">19$</h2>
+                <h4 class="text-[18px] text-[#6c85df] mb-1">per month</h4>
+                <p class="text-[18px] text-gray-600 leading-relaxed">Slate helps you see how many more days you need...
+                </p>
+
+                <a href="#"
+                    class="bg-[#FF6551] text-white w-[243px] h-[52px] rounded-md flex items-center justify-center text-[18px] font-semibold hover:bg-[#e55a4a] transition-colors duration-300">
+                    Try For Free
+                </a>
+
+                <!-- Checklist -->
+                <div class="flex flex-col space-y-[10px] mt-[10px]">
+                    <div class="flex items-center gap-[10px]">
+                        <div class="bg-green-600 w-[32px] h-[32px] rounded-full flex items-center justify-center">
+                            <span class="text-white text-[16px]">✔</span>
+                        </div>
+                        <span class="text-[18px] text-gray-600">Unlimited product updates</span>
+                    </div>
+                    <div class="flex items-center gap-[10px]">
+                        <div class="bg-green-600 w-[32px] h-[32px] rounded-full flex items-center justify-center">
+                            <span class="text-white text-[16px]">✔</span>
+                        </div>
+                        <span class="text-[18px] text-gray-600">Unlimited product updates</span>
+                    </div>
+                    <div class="flex items-center gap-[10px]">
+                        <div class="bg-green-600 w-[32px] h-[32px] rounded-full flex items-center justify-center">
+                            <span class="text-white text-[16px]">✔</span>
+                        </div>
+                        <span class="text-[18px] text-gray-600">Unlimited product updates</span>
+                    </div>
+                    <div class="flex items-center gap-[10px]">
+                        <div class="bg-gray-500 w-[32px] h-[32px] rounded-full flex items-center justify-center">
+                            <span class="text-white text-[16px]">✔</span>
+                        </div>
+                        <span class="text-[18px] text-gray-600">1GB Cloud storage</span>
+                    </div>
+                    <div class="flex items-center gap-[10px]">
+                        <div class="bg-gray-500 w-[32px] h-[32px] rounded-full flex items-center justify-center">
+                            <span class="text-white text-[16px]">✔</span>
+                        </div>
+                        <span class="text-[18px] text-gray-600">Email and community support</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- ===== Card 2 ===== -->
+            <div
+                class="bg-white w-[323px] h-[888px] rounded-[20px] flex flex-col items-start text-left shadow-lg px-[40px] py-[50px] gap-[25px] relative">
+                <!-- Icon -->
+                <div class="bg-[#FF6551] p-[15px] rounded-full flex items-center justify-center">
+                    <i class="fa-solid fa-heart text-white text-[40px]"></i>
+                </div>
+
+                <div
+                    class="bg-orange-500 text-white w-[90px] h-[90px] rounded-[52px] flex items-center justify-center text-sm font-semibold absolute top-0 right-0 translate-x-1/2 -translate-y-1/2">
+                    New
+                </div>
+
+                <h3 class="text-[24px] font-bold text-black">FREE</h3>
+                <h6 class="text-[18px] text-gray-600 font-medium">Organize across all apps by hand</h6>
+                <h2 class="text-[24px] font-bold text-[#FF6551]">19$</h2>
+                <h4 class="text-[18px] text-[#6c85df] mb-1">per month</h4>
+                <p class="text-[18px] text-gray-600 leading-relaxed">Slate helps you see how many more days you need...
+                </p>
+
+                <a href="#"
+                    class="bg-[#FF6551] text-white w-[243px] h-[52px] rounded-md flex items-center justify-center text-[18px] font-semibold hover:bg-[#e55a4a] transition-colors duration-300">
+                    Try For Free
+                </a>
+
+                <div class="flex flex-col space-y-[10px] mt-[10px]">
+                    <div class="flex items-center gap-[10px]">
+                        <div class="bg-green-600 w-[32px] h-[32px] rounded-full flex items-center justify-center"><span
+                                class="text-white text-[16px]">✔</span></div>
+                        <span class="text-[18px] text-gray-600">Unlimited product updates</span>
+                    </div>
+                    <div class="flex items-center gap-[10px]">
+                        <div class="bg-green-600 w-[32px] h-[32px] rounded-full flex items-center justify-center"><span
+                                class="text-white text-[16px]">✔</span></div>
+                        <span class="text-[18px] text-gray-600">Unlimited product updates</span>
+                    </div>
+                    <div class="flex items-center gap-[10px]">
+                        <div class="bg-green-600 w-[32px] h-[32px] rounded-full flex items-center justify-center"><span
+                                class="text-white text-[16px]">✔</span></div>
+                        <span class="text-[18px] text-gray-600">Unlimited product updates</span>
+                    </div>
+                    <div class="flex items-center gap-[10px]">
+                        <div class="bg-gray-500 w-[32px] h-[32px] rounded-full flex items-center justify-center"><span
+                                class="text-white text-[16px]">✔</span></div>
+                        <span class="text-[18px] text-gray-600">1GB Cloud storage</span>
+                    </div>
+                    <div class="flex items-center gap-[10px]">
+                        <div class="bg-gray-500 w-[32px] h-[32px] rounded-full flex items-center justify-center"><span
+                                class="text-white text-[16px]">✔</span></div>
+                        <span class="text-[18px] text-gray-600">Email and community support</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- ===== Card 3 ===== -->
+            <div
+                class="bg-white w-[323px] h-[888px] rounded-[20px] flex flex-col items-start text-left shadow-lg px-[40px] py-[50px] gap-[25px] relative">
+                <!-- Icon -->
+                <div class="bg-[#FF6551] p-[15px] rounded-full flex items-center justify-center">
+                    <i class="fa-solid fa-heart text-white text-[40px]"></i>
+                </div>
+
+                <h3 class="text-[24px] font-bold text-black">FREE</h3>
+                <h6 class="text-[18px] text-gray-600 font-medium">Organize across all apps by hand</h6>
+                <h2 class="text-[24px] font-bold text-[#FF6551]">19$</h2>
+                <h4 class="text-[18px] text-[#6c85df] mb-1">per month</h4>
+                <p class="text-[18px] text-gray-600 leading-relaxed">Slate helps you see how many more days you need...
+                </p>
+
+                <a href="#"
+                    class="bg-[#FF6551] text-white w-[243px] h-[52px] rounded-md flex items-center justify-center text-[18px] font-semibold hover:bg-[#e55a4a] transition-colors duration-300">
+                    Try For Free
+                </a>
+
+                <div class="flex flex-col space-y-[10px] mt-[10px]">
+                    <div class="flex items-center gap-[10px]">
+                        <div class="bg-green-600 w-[32px] h-[32px] rounded-full flex items-center justify-center"><span
+                                class="text-white text-[16px]">✔</span></div>
+                        <span class="text-[18px] text-gray-600">Unlimited product updates</span>
+                    </div>
+                    <div class="flex items-center gap-[10px]">
+                        <div class="bg-green-600 w-[32px] h-[32px] rounded-full flex items-center justify-center"><span
+                                class="text-white text-[16px]">✔</span></div>
+                        <span class="text-[18px] text-gray-600">Unlimited product updates</span>
+                    </div>
+                    <div class="flex items-center gap-[10px]">
+                        <div class="bg-green-600 w-[32px] h-[32px] rounded-full flex items-center justify-center"><span
+                                class="text-white text-[16px]">✔</span></div>
+                        <span class="text-[18px] text-gray-600">Unlimited product updates</span>
+                    </div>
+                    <div class="flex items-center gap-[10px]">
+                        <div class="bg-gray-500 w-[32px] h-[32px] rounded-full flex items-center justify-center"><span
+                                class="text-white text-[16px]">✔</span></div>
+                        <span class="text-[18px] text-gray-600">1GB Cloud storage</span>
+                    </div>
+                    <div class="flex items-center gap-[10px]">
+                        <div class="bg-gray-500 w-[32px] h-[32px] rounded-full flex items-center justify-center"><span
+                                class="text-white text-[16px]">✔</span></div>
+                        <span class="text-[18px] text-gray-600">Email and community support</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- ====== Sixth Page Section ====== -->
+    <section
+        class="flex flex-col items-start justify-start px-[120px] py-[80px] bg-white gap-[100px] w-[1440px] h-auto mx-auto relative">
+
+        <!-- Text Section -->
+        <div class="flex flex-col justify-center w-[1044px] h-auto gap-[10px] text-left">
+            <h4 class="font-bold text-red-600 text-base">Courses</h4>
+            <h1 class="font-bold text-black text-4xl">Get Quality Education</h1>
+            <p class="text-gray-600 leading-loose">Problems trying to resolve the conflict between</p>
+            <p class="text-gray-600 leading-loose">the two major realms of Classical physics: Newtonian mechanics</p>
+        </div>
+
+        <!-- Box Container with proper gap -->
+        <div class="flex justify-between w-[1080px] gap-[60px] mx-auto">
+
+            <!-- Box 1 -->
+            <div class="flex flex-col items-center text-center w-[508px] bg-white rounded-lg p-6 ">
+                <img src="page_6 (1).jpg" alt="1st" class="w-[128px] h-[128px] rounded-full object-cover mb-6">
+                <p class="text-gray-600 leading-loose mb-6 text-sm">
+                    Slate helps you see how many more days you need to work to reach your financial goal for the month
+                    and year.
+                </p>
+                <div class="flex items-center gap-1 mb-4">
+                    <span class="text-yellow-500 text-lg">★</span>
+                    <span class="text-yellow-500 text-lg">★</span>
+                    <span class="text-yellow-500 text-lg">★</span>
+                    <span class="text-yellow-500 text-lg">★</span>
+                    <span class="text-gray-300 text-lg">☆</span>
+                </div>
+                <h5 class="font-bold text-black text-lg">Regina Miles</h5>
+                <h6 class=" text-sm">Designer</h6>
+            </div>
+
+            <!-- Box 2 -->
+            <div class="flex flex-col items-center text-center w-[508px] bg-white rounded-lg p-6">
+                <img src="page_6 (2).jpg" alt="2nd" class="w-[128px] h-[128px] rounded-full object-cover mb-6">
+                <p class="text-gray-600 leading-loose mb-6 text-sm">
+                    Slate helps you see how many more days you need to work to reach your financial goal for the month
+                    and year.
+                </p>
+                <div class="flex items-center gap-1 mb-4">
+                    <span class="text-yellow-500 text-lg">★</span>
+                    <span class="text-yellow-500 text-lg">★</span>
+                    <span class="text-yellow-500 text-lg">★</span>
+                    <span class="text-yellow-500 text-lg">★</span>
+                    <span class="text-gray-300 text-lg">☆</span>
+                </div>
+                <h5 class="font-bold text-black text-lg">Regina Miles</h5>
+                <h6 class="text-sm">Designer</h6>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Seventh Page Section -->
+    <section class="flex flex-col items-center justify-start w-[1440px] h-[866px] mx-auto bg-white relative">
+
+        <!-- Text + Search Container (Center, 1050px wide) -->
+        <div class="flex flex-col items-center w-[1050px] h-[592px] pt-[160px] pb-[160px] gap-[80px]">
+
+            <!-- Text Section (Center, 692px wide) -->
+            <div class="flex flex-col items-center text-center w-[692px] h-[134px] gap-4">
+                <h4 class="font-bold text-[#FF6551] text-base">Newsletter</h4>
+                <h1 class="font-bold text-black text-4xl">Our Popular Courses</h1>
+                <p class="text-gray-600 leading-loose">Problems trying to resolve the conflict between</p>
+                <p class="text-gray-600 leading-loose">the two major realms of Classical physics: Newtonian mechanics
+                </p>
+            </div>
+
+            <!-- Search Input + Button (688px + 117px, gap 30px) -->
+            <div class="flex items-center w-[805px] h-[58px] gap-[30px]">
+                <input type="email"
+                    class="flex-1 h-full px-4 border border-black rounded-l-md text-base outline-none placeholder-gray-400"
+                    placeholder="Your Email">
+                <button
+                    class="w-[117px] h-full bg-[#FF6551] text-white rounded-r-md hover:bg-red-700 transition-colors duration-300 flex items-center justify-center font-medium">
+                    Subscribe
+                </button>
+            </div>
+        </div>
+
+        <!-- Info Boxes Container (1050px wide, 270px high) -->
+        <div class="flex justify-center w-[1050px] h-[270px] pt-[50px] pb-[50px] gap-[20px]">
+
+            <!-- Info Box 1 -->
+            <div class="w-[148px] h-[170px] flex flex-col gap-2">
+                <h5 class="font-bold text-black text-sm mb-2">Company Info</h5>
+                <p class="text-gray-600 text-xs leading-relaxed">About Us</p>
+                <p class="text-gray-600 text-xs leading-relaxed">Carrier</p>
+                <p class="text-gray-600 text-xs leading-relaxed">We are hiring</p>
+                <p class="text-gray-600 text-xs leading-relaxed">Blog</p>
+            </div>
+
+            <!-- Info Box 2 -->
+            <div class="w-[148px] h-[170px] flex flex-col gap-2">
+                <h5 class="font-bold text-black text-sm mb-2">Legal</h5>
+                <p class="text-gray-600 text-xs leading-relaxed">About Us</p>
+                <p class="text-gray-600 text-xs leading-relaxed">Carrier</p>
+                <p class="text-gray-600 text-xs leading-relaxed">We are hiring</p>
+                <p class="text-gray-600 text-xs leading-relaxed">Blog</p>
+            </div>
+
+            <!-- Info Box 3 -->
+            <div class="w-[148px] h-[170px] flex flex-col gap-2">
+                <h5 class="font-bold text-black text-sm mb-2">Features</h5>
+                <p class="text-gray-600 text-xs leading-relaxed">Business Marketing</p>
+                <p class="text-gray-600 text-xs leading-relaxed">User Analytic</p>
+                <p class="text-gray-600 text-xs leading-relaxed">Live Chat</p>
+                <p class="text-gray-600 text-xs leading-relaxed">Unlimited Support</p>
+            </div>
+
+            <!-- Info Box 4 -->
+            <div class="w-[148px] h-[170px] flex flex-col gap-2">
+                <h5 class="font-bold text-black text-sm mb-2">Resources</h5>
+                <p class="text-gray-600 text-xs leading-relaxed">IOS & Android</p>
+                <p class="text-gray-600 text-xs leading-relaxed">Watch and Demo</p>
+                <p class="text-gray-600 text-xs leading-relaxed">Customers</p>
+                <p class="text-gray-600 text-xs leading-relaxed">API</p>
+            </div>
+
+            <!-- Info Box 5 (Get In Touch) -->
+            <div class="w-[148px] h-[170px] flex flex-col gap-2">
+                <h5 class="font-bold text-black text-sm mb-2">Get In Touch</h5>
+                <div class="flex items-center gap-1 text-xs text-gray-600">
+                    <i class="fa-solid fa-phone text-[#FF6551]"></i>
+                    <span>(480) 555-0103</span>
+                </div>
+                <div class="flex items-start gap-1 text-xs text-gray-600">
+                    <i class="fa-solid fa-location-dot text-[#FF6551] mt-0.5"></i>
+                    <span>4517 Washington Ave. Manchester, Kentucky 39495</span>
+                </div>
+                <div class="flex items-center gap-1 text-xs text-gray-600">
+                    <i class="fa-solid fa-envelope text-[#FF6551]"></i>
+                    <span>debra.holt@example.com</span>
+                </div>
+            </div>
+
+        </div>
+    </section>
+    <!-- Eighth Page Section (Footer) -->
+    <section class="w-[1440px] h-[74px] mx-auto mt-[272px] bg-gray-50 flex items-center px-[120px]">
+        <div class="flex justify-between items-center w-[1049px] h-[24px] gap-[213px] mx-auto">
+
+            <!-- Left Text -->
+            <h5 class="text-black text-base leading-6 font-normal m-0 whitespace-nowrap">
+                Made With Love By Figmaland All Right Reserved
+            </h5>
+
+            <!-- Right Social Icons: Facebook, Instagram, Twitter Bird -->
+            <div class="flex gap-6 items-center">
+
+                <!-- Facebook -->
+                <a href="#" class="text-[#FF6551] hover:text-red-700 transition-colors duration-300">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor"
+                        xmlns="http://www.w3.org/2000/svg">
+                        <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3V2z" />
+                    </svg>
+                </a>
+
+                <!-- Instagram -->
+                <a href="#" class="text-[#FF6551] hover:text-red-700 transition-colors duration-300">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                        stroke-linecap="round" stroke-linejoin="round" xmlns="http://www.w3.org/2000/svg">
+                        <rect x="2" y="2" width="20" height="20" rx="5" ry="5" />
+                        <circle cx="12" cy="12" r="4.5" />
+                        <circle cx="18" cy="6" r="1" />
+                    </svg>
+                </a>
+
+                <!-- Twitter Bird (পুরানো পাখির আইকন) -->
+                <a href="#" class="text-[#FF6551] hover:text-red-700 transition-colors duration-300">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor"
+                        xmlns="http://www.w3.org/2000/svg">
+                        <path
+                            d="M23.643 4.937c-.835.37-1.732.62-2.675.733a4.67 4.67 0 0 0 2.048-2.578 9.3 9.3 0 0 1-2.958 1.13 4.66 4.66 0 0 0-7.938 4.25 13.229 13.229 0 0 1-9.602-4.868c-.4.69-.63 1.49-.63 2.342 0 1.616.823 3.043 2.072 3.878a4.64 4.64 0 0 1-2.11-.583v.06a4.66 4.66 0 0 0 3.737 4.568 4.692 4.692 0 0 1-2.104.08 4.661 4.661 0 0 0 4.352 3.234 9.348 9.348 0 0 1-5.787 1.995 9.5 9.5 0 0 1-1.113-.065 13.175 13.175 0 0 0 7.14 2.093c8.57 0 13.255-7.098 13.255-13.254 0-.2-.005-.402-.014-.602a9.47 9.47 0 0 0 2.323-2.41l.002-.003z" />
+                    </svg>
+                </a>
+
+            </div>
+        </div>
+    </section>
+</body>
+
+</html>
